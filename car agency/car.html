@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car details — Car-vroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">CAR-VROOM</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cars.html" class="active">Cars</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <section class="detail">
+    <div class="container">
+      <a href="cars.html" class="back-link">← Back to cars</a>
+      <div id="detail-content"></div>
+    </div>
+  </section>
+
+  <div id="booking-modal" class="modal hidden">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+      <h2>Book this car</h2>
+      <p class="muted" id="booking-car-name"></p>
+      <form id="booking-form">
+        <label>Full name<input type="text" name="name" required /></label>
+        <label>Phone<input type="tel" name="phone" required /></label>
+        <div class="row">
+          <label>Pick-up date<input type="date" name="start" required /></label>
+          <label>Return date<input type="date" name="end" required /></label>
+        </div>
+        <div id="booking-summary" class="muted"></div>
+        <button type="submit" class="btn btn-primary full">Confirm booking</button>
+      </form>
+      <div id="booking-success" class="success hidden">
+        <h3>Booking confirmed ✓</h3>
+        <p>We've saved your reservation. We'll reach out shortly to finalize the details.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">CAR-VROOM</p>
+        <p class="muted">Everyday rentals, honest prices.</p>
+      </div>
+      <div class="muted">© <span id="year"></span> Car-vroom. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

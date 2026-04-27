@@ -1,0 +1,174 @@
+[
+  {
+    "id": 1,
+    "name": "Toyota Corolla",
+    "price_per_day": 350,
+    "image": "https://images.unsplash.com/photo-1623006772851-a3a8c6f6b1d2?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "A reliable, fuel-efficient sedan — perfect for everyday city driving and longer road trips.",
+    "specs": {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "year": 2023,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "seats": 5,
+      "luggage": "2 bags"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Volkswagen Golf",
+    "price_per_day": 420,
+    "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f37?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "Compact, agile, and surprisingly spacious. The Golf is a German classic that punches above its weight.",
+    "specs": {
+      "brand": "Volkswagen",
+      "model": "Golf",
+      "year": 2022,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "seats": 5,
+      "luggage": "2 bags"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Hyundai Tucson",
+    "price_per_day": 58,
+    "image": "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1610214513987-71d3e252e926?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "A modern crossover SUV with strong cargo room and a comfortable ride for the whole family.",
+    "specs": {
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "year": 2023,
+      "fuel": "Hybrid",
+      "transmission": "Automatic",
+      "seats": 5,
+      "luggage": "4 bags"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Renault Clio",
+    "price_per_day": 28,
+    "image": "https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "Tiny on the outside, clever on the inside. The cheapest way to zip around town in style.",
+    "specs": {
+      "brand": "Renault",
+      "model": "Clio",
+      "year": 2022,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "seats": 5,
+      "luggage": "1 bag"
+    }
+  },
+  {
+    "id": 5,
+    "name": "BMW 3 Series",
+    "price_per_day": 95,
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1556800572-1b8aedf82eed?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "Executive comfort meets sport-tuned performance. Treat yourself for that big meeting.",
+    "specs": {
+      "brand": "BMW",
+      "model": "320i",
+      "year": 2024,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "seats": 5,
+      "luggage": "3 bags"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Tesla Model 3",
+    "price_per_day": 110,
+    "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1617704548623-340376564e68?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "All-electric, autopilot-ready, and silent as a whisper. The future of driving, available today.",
+    "specs": {
+      "brand": "Tesla",
+      "model": "Model 3",
+      "year": 2024,
+      "fuel": "Electric",
+      "transmission": "Automatic",
+      "seats": 5,
+      "luggage": "3 bags"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Ford Mustang",
+    "price_per_day": 130,
+    "image": "https://images.unsplash.com/photo-1547245324-d777c6f05e80?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "American muscle, properly delivered. Loud, fast, and grin-inducing on every corner.",
+    "specs": {
+      "brand": "Ford",
+      "model": "Mustang GT",
+      "year": 2023,
+      "fuel": "Petrol",
+      "transmission": "Automatic",
+      "seats": 4,
+      "luggage": "2 bags"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Mercedes-Benz V-Class",
+    "price_per_day": 145,
+    "image": "https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1583267746897-2cf66319ef97?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "Premium 8-seat van with captain's chairs and limousine-grade comfort. Perfect for groups.",
+    "specs": {
+      "brand": "Mercedes-Benz",
+      "model": "V-Class",
+      "year": 2023,
+      "fuel": "Diesel",
+      "transmission": "Automatic",
+      "seats": 8,
+      "luggage": "6 bags"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Dacia Duster",
+    "price_per_day": 38,
+    "image": "https://images.unsplash.com/photo-1568844293986-8d0400bd4745?auto=format&fit=crop&w=1200&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "description": "Rugged budget SUV with real off-road chops. Great for weekend escapes and rough roads.",
+    "specs": {
+      "brand": "Dacia",
+      "model": "Duster",
+      "year": 2022,
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "seats": 5,
+      "luggage": "3 bags"
+    }
+  }
+]

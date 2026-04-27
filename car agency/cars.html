@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cars — Car-vroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">CAR-VROOM</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cars.html" class="active">Cars</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">OUR FLEET</p>
+      <h1>Find your ride.</h1>
+    </div>
+  </section>
+
+  <section class="catalog">
+    <div class="container">
+      <div class="filters">
+        <input type="search" id="search" placeholder="Search by name or brand..." />
+        <select id="filter-brand"><option value="">All brands</option></select>
+        <select id="filter-sort">
+          <option value="default">Sort: Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name">Name (A–Z)</option>
+        </select>
+      </div>
+      <div id="cars-grid" class="cars-grid"></div>
+      <p id="empty" class="muted center hidden">No cars match your search.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">CAR-VROOM</p>
+        <p class="muted">Everyday rentals, honest prices.</p>
+      </div>
+      <div class="muted">© <span id="year"></span> Car-vroom. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

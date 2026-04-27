@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car-vroom — Everyday Rentals, Honest Prices</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">CAR-VROOM</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="cars.html">Cars</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow">EVERYDAY RENTALS</p>
+      <h1>Drive more.<br/>Pay less.</h1>
+      <p class="hero-sub">Honest prices, no hidden fees. Pick a car, set your dates, and you're on the road.</p>
+      <div class="hero-cta">
+        <a href="cars.html" class="btn btn-primary">Browse Cars</a>
+        <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container about-grid">
+      <div>
+        <p class="eyebrow">ABOUT US</p>
+        <h2>A small agency with a big fleet.</h2>
+        <p>Car-vroom started as a single car parked on a quiet street. Today we run a clean, modern fleet across the city — sedans, SUVs, and a couple of weekend toys.</p>
+        <p>Every car is serviced, sanitized, and ready to roll. No surprises, no upsells.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Cars in fleet</span></div>
+        <div class="stat"><span class="stat-num">4.9</span><span class="stat-label">Customer rating</span></div>
+        <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Roadside support</span></div>
+        <div class="stat"><span class="stat-num">0</span><span class="stat-label">Hidden fees</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FEATURED</p>
+        <h2>Popular this week</h2>
+      </div>
+      <div id="featured-grid" class="cars-grid"></div>
+      <div class="center"><a href="cars.html" class="btn btn-primary">See all cars →</a></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">CAR-VROOM</p>
+        <p class="muted">Everyday rentals, honest prices.</p>
+      </div>
+      <div class="muted">© <span id="year"></span> Car-vroom. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

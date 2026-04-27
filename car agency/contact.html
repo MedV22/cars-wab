@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Car-vroom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">CAR-VROOM</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cars.html">Cars</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">CONTACT</p>
+      <h1>Let's talk.</h1>
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2>Reach us directly</h2>
+        <ul class="info-list">
+          <li><span class="ico">📞</span><div><strong>Phone</strong><p>+212 600 000 000</p></div></li>
+          <li><span class="ico">✉</span><div><strong>Email</strong><p>hello@car-vroom.example</p></div></li>
+          <li><span class="ico">📍</span><div><strong>Address</strong><p>14 Avenue Mohammed V, Casablanca</p></div></li>
+          <li><span class="ico">🕘</span><div><strong>Hours</strong><p>Mon–Sat · 8am – 8pm</p></div></li>
+        </ul>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <h2>Send a message</h2>
+        <label>Name<input type="text" name="name" required /></label>
+        <label>Email<input type="email" name="email" required /></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-primary full">Send message</button>
+        <p id="contact-success" class="success-inline hidden">Thanks! We'll get back to you soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <div class="container">
+      <div class="section-head" style="text-align:left;margin-bottom:28px;">
+        <p class="eyebrow">FIND US</p>
+        <h2>Stop by the lot.</h2>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          title="Car-vroom location map"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d8460.651977256732!2d-7.8162997796265055!3d33.52217186240041!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sma!4v1777317690594!5m2!1sen!2sma"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">CAR-VROOM</p>
+        <p class="muted">Everyday rentals, honest prices.</p>
+      </div>
+      <div class="muted">© <span id="year"></span> Car-vroom. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
